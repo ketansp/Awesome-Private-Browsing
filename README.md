@@ -36,6 +36,7 @@ Accepting all contributions that surface useful content on the topic of private 
 - [Chrome Developers](https://developer.chrome.com/docs/privacy-sandbox/user-agent/): User-Agent reduction in Chrome Privacy Sandbox.
 - [Menlo Remote Browser](https://www.menlosecurity.com/product/remote-browser-isolation/): routes all online activity through a remote cloud-based browser
 - [Viewfinder Remote Browser](https://github.com/i5ik/Viewfinder): remote isolated web browser that runs in the cloud to protect your device.
+- [Nav0](https://nav0.org): "Browse. Nothing More." — a minimal, privacy-focused desktop browser with zero telemetry, zero tracking, and no data collection.
 --------
 
 ## Browser Extensions
